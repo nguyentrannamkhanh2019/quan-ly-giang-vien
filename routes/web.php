@@ -1,8 +1,14 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\PageController;
 
-// Route trả về view: hiển thị file resources/views/welcome.blade.php
+//Trang tong quan gioi thieu do controller xu ly
+Route::get('/',[HomeController::class,'index'])->name('home');
+Route::get('/gioi-thieu',[PageController::class,'index'])->name('about');
+
+/* Route trả về view: hiển thị file resources/views/welcome.blade.php
 Route::get('/', function () {
     return view('welcome');
 });
@@ -30,4 +36,4 @@ Route::get('/lien-ket', function () {
     $html .= '<p><a href="' . route('giangvien.ma', ['ma' => 'GV001']) . '">Giảng viên GV001</a>: ' . route('giangvien.ma', ['ma' => 'GV001']) . '</p>';
     $html .= '<p><a href="' . route('xinchao', ['ten' => 'Hoa']) . '">Chào cô Hoa</a>: ' . route('xinchao', ['ten' => 'Hoa']) . '</p>';
     return $html;
-})->name('links');
+})->name('links');*/
