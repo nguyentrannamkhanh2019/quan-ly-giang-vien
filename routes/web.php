@@ -6,7 +6,8 @@ use App\Http\Controllers\PageController;
 
 //Trang tong quan gioi thieu do controller xu ly
 Route::get('/',[HomeController::class,'index'])->name('home');
-Route::get('/gioi-thieu',[PageController::class,'index'])->name('about');
+Route::get('/gioi-thieu',[PageController::class,'about'])->name('about');
+Route::get('/danh-sach-giang-vien', [PageController::class, 'danhSachGiangVien'])->name('giangvien.mau');
 
 /* Route trả về view: hiển thị file resources/views/welcome.blade.php
 Route::get('/', function () {

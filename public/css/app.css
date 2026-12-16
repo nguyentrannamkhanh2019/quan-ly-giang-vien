@@ -77,18 +77,18 @@ body{
 .page-title{
     font-size: 1.8rem;
     font-weight: 700;
-    margin-bottom: 4px;
+    margin:20px 0 20px 20px;
 }
 
 .page-subtitle{
     color: #6b7280;
-    margin-bottom: 24px;
+    margin:20px 0 20px 20px;
 }
 
 .card-box{
     background-color: #ffffff;
     border-color: var(--hactech-red);
-    color: #ffffff;
+    color: #000000;
     padding:24px;
 }
 
